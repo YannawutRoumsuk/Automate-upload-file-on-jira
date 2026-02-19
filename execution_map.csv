@@ -1,0 +1,4 @@
+issue_key,execution_id,issue_id,project_id,cycle_id,version_id
+SAMPLE-NEWKEY,execution-id-uuid,issue-id-number,10764,cycle-id-uuid,16766
+SAMPLE-SAMEKEY-DIFF-CYCLE,execution-id-uuid,issue-id-number,10764,another-cycle-id-uuid,16766
+SAMPLE-SAMEKEY-DIFF-PROJECT,execution-id-uuid,issue-id-number,another-project-id,cycle-id-uuid,16766
